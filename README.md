@@ -1,2 +1,3 @@
-# advent-of-code-shiny-giggle
-Code used to solve https://adventofcode.com/
+# Dépôt archivé
+
+Migré vers https://codeberg.org/agnes/advent-of-code-shiny-giggle
