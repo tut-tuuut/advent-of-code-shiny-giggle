@@ -2,3 +2,4 @@ vendor
 __pycache__
 *.input.txt
 *.egg-info
+input.txt
